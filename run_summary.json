@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-11-28T17:07:47.672814+00:00",
+  "run_utc": "2026-11-28T21:11:19.090123+00:00",
   "alert_links": 3609,
   "pages_checked": 0,
   "postings_evaluated": 3609,
@@ -7,7 +7,7 @@
   "new_review_candidates_for_email": 0,
   "company_feeds_configured": 35,
   "tracker_totals": {
-    "Excluded": 5301,
+    "Excluded": 5306,
     "Review": 181
   },
   "preview": false,
@@ -331,7 +331,7 @@
     {
       "source": "Workday:genpact/External_Careers",
       "status": "ok",
-      "postings_read": 148,
+      "postings_read": 146,
       "details_read": 2,
       "invalid_postings": 0,
       "capped": false,
@@ -347,11 +347,11 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "14:00 IST",
-    "runner_started_utc": "2026-11-28T17:07:42Z",
-    "collection_started_utc": "2026-11-28T17:07:47.672814+00:00",
-    "report_generated_utc": "2026-11-28T17:08:33.384445+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/46168800181"
+    "scheduled_target": "19:00 IST",
+    "runner_started_utc": "2026-11-28T21:11:11Z",
+    "collection_started_utc": "2026-11-28T21:11:19.090123+00:00",
+    "report_generated_utc": "2026-11-28T21:12:06.346672+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/46190266642"
   },
   "current_run": {
     "unique_collected": 3609,
@@ -365,7 +365,7 @@
       "skills": 3603,
       "location": 3005,
       "experience": 3460,
-      "date": 3223,
+      "date": 3219,
       "role": 3298
     }
   }
