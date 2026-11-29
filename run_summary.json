@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-11-29T17:07:19.491417+00:00",
+  "run_utc": "2026-11-29T21:24:57.831110+00:00",
   "alert_links": 3607,
   "pages_checked": 0,
   "postings_evaluated": 3607,
@@ -232,7 +232,7 @@
     {
       "source": "Workday:redhat/jobs",
       "status": "ok",
-      "postings_read": 25,
+      "postings_read": 24,
       "details_read": 0,
       "invalid_postings": 0,
       "capped": false,
@@ -243,7 +243,7 @@
     {
       "source": "Workday:paloaltonetworks/panwexternalcareers",
       "status": "ok",
-      "postings_read": 147,
+      "postings_read": 143,
       "details_read": 0,
       "invalid_postings": 0,
       "capped": false,
@@ -265,7 +265,7 @@
     {
       "source": "Workday:expedia/search",
       "status": "ok",
-      "postings_read": 17,
+      "postings_read": 16,
       "details_read": 0,
       "invalid_postings": 0,
       "capped": false,
@@ -320,7 +320,7 @@
     {
       "source": "Workday:cnx/external_global",
       "status": "ok",
-      "postings_read": 2,
+      "postings_read": 1,
       "details_read": 0,
       "invalid_postings": 0,
       "capped": false,
@@ -331,7 +331,7 @@
     {
       "source": "Workday:genpact/External_Careers",
       "status": "ok",
-      "postings_read": 146,
+      "postings_read": 123,
       "details_read": 2,
       "invalid_postings": 0,
       "capped": false,
@@ -347,11 +347,11 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "14:00 IST",
-    "runner_started_utc": "2026-11-29T17:07:15Z",
-    "collection_started_utc": "2026-11-29T17:07:19.491417+00:00",
-    "report_generated_utc": "2026-11-29T17:08:01.364510+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/46287788385"
+    "scheduled_target": "19:00 IST",
+    "runner_started_utc": "2026-11-29T21:24:53Z",
+    "collection_started_utc": "2026-11-29T21:24:57.831110+00:00",
+    "report_generated_utc": "2026-11-29T21:25:41.958314+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/46312005107"
   },
   "current_run": {
     "unique_collected": 3607,
@@ -365,7 +365,7 @@
       "skills": 3601,
       "location": 3003,
       "experience": 3458,
-      "date": 3219,
+      "date": 3220,
       "role": 3296
     }
   }
