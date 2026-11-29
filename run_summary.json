@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-11-29T12:22:17.646841+00:00",
+  "run_utc": "2026-11-29T17:07:19.491417+00:00",
   "alert_links": 3607,
   "pages_checked": 0,
   "postings_evaluated": 3607,
@@ -7,7 +7,7 @@
   "new_review_candidates_for_email": 0,
   "company_feeds_configured": 35,
   "tracker_totals": {
-    "Excluded": 5307,
+    "Excluded": 5308,
     "Review": 182
   },
   "preview": false,
@@ -232,7 +232,7 @@
     {
       "source": "Workday:redhat/jobs",
       "status": "ok",
-      "postings_read": 28,
+      "postings_read": 25,
       "details_read": 0,
       "invalid_postings": 0,
       "capped": false,
@@ -243,7 +243,7 @@
     {
       "source": "Workday:paloaltonetworks/panwexternalcareers",
       "status": "ok",
-      "postings_read": 148,
+      "postings_read": 147,
       "details_read": 0,
       "invalid_postings": 0,
       "capped": false,
@@ -347,11 +347,11 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "09:00 IST",
-    "runner_started_utc": "2026-11-29T12:22:11Z",
-    "collection_started_utc": "2026-11-29T12:22:17.646841+00:00",
-    "report_generated_utc": "2026-11-29T12:23:03.751100+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/46261893567"
+    "scheduled_target": "14:00 IST",
+    "runner_started_utc": "2026-11-29T17:07:15Z",
+    "collection_started_utc": "2026-11-29T17:07:19.491417+00:00",
+    "report_generated_utc": "2026-11-29T17:08:01.364510+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/46287788385"
   },
   "current_run": {
     "unique_collected": 3607,
@@ -363,9 +363,9 @@
     },
     "filter_reasons": {
       "skills": 3601,
-      "location": 3004,
+      "location": 3003,
       "experience": 3458,
-      "date": 3220,
+      "date": 3219,
       "role": 3296
     }
   }
