@@ -1,42 +1,42 @@
 {
-  "run_utc": "2026-12-02T11:56:39.256280+00:00",
-  "alert_links": 3574,
+  "run_utc": "2026-12-03T02:54:20.900828+00:00",
+  "alert_links": 3588,
   "pages_checked": 0,
-  "postings_evaluated": 3574,
+  "postings_evaluated": 3588,
   "new_matches_for_email": 0,
   "new_review_candidates_for_email": 0,
   "company_feeds_configured": 35,
   "tracker_totals": {
-    "Excluded": 5530,
-    "Review": 187
+    "Excluded": 5605,
+    "Review": 185
   },
   "preview": false,
   "email_alert_links": 0,
-  "company_board_jobs": 3574,
+  "company_board_jobs": 3588,
   "links_by_source": {
     "Greenhouse:airbnb": 189,
     "Greenhouse:cloudflare": 300,
-    "Greenhouse:commvault": 54,
+    "Greenhouse:commvault": 55,
     "Greenhouse:datadog": 300,
-    "Greenhouse:dropbox": 55,
+    "Greenhouse:dropbox": 64,
     "Greenhouse:elastic": 300,
     "Greenhouse:epicgames": 131,
-    "Greenhouse:figma": 136,
-    "Greenhouse:gitlab": 243,
+    "Greenhouse:figma": 137,
+    "Greenhouse:gitlab": 242,
     "Greenhouse:groww": 9,
     "Greenhouse:inmobi": 64,
     "Greenhouse:mongodb": 300,
-    "Greenhouse:qualtrics": 187,
-    "Greenhouse:razorpaysoftwareprivatelimited": 23,
+    "Greenhouse:qualtrics": 197,
+    "Greenhouse:razorpaysoftwareprivatelimited": 22,
     "Greenhouse:stripe": 300,
-    "Greenhouse:twilio": 115,
+    "Greenhouse:twilio": 110,
     "Lever:paytm": 188,
     "Smartrecruiters:BoschGroup": 300,
-    "Smartrecruiters:Freshworks": 22,
+    "Smartrecruiters:Freshworks": 23,
     "Smartrecruiters:Nagarro1": 195,
     "Smartrecruiters:SGS": 16,
     "Smartrecruiters:ServiceNow": 76,
-    "Smartrecruiters:SopraSteria1": 70,
+    "Smartrecruiters:SopraSteria1": 69,
     "Workday:expedia/search": 1
   },
   "source_status": [
@@ -57,21 +57,21 @@
     {
       "source": "Greenhouse:dropbox",
       "status": "ok",
-      "postings_read": 55,
+      "postings_read": 64,
       "invalid_postings": 0,
       "capped": false
     },
     {
       "source": "Greenhouse:qualtrics",
       "status": "ok",
-      "postings_read": 187,
+      "postings_read": 197,
       "invalid_postings": 0,
       "capped": false
     },
     {
       "source": "Greenhouse:commvault",
       "status": "ok",
-      "postings_read": 54,
+      "postings_read": 55,
       "invalid_postings": 0,
       "capped": false
     },
@@ -106,21 +106,21 @@
     {
       "source": "Greenhouse:twilio",
       "status": "ok",
-      "postings_read": 115,
+      "postings_read": 110,
       "invalid_postings": 0,
       "capped": false
     },
     {
       "source": "Greenhouse:gitlab",
       "status": "ok",
-      "postings_read": 243,
+      "postings_read": 242,
       "invalid_postings": 0,
       "capped": false
     },
     {
       "source": "Greenhouse:razorpaysoftwareprivatelimited",
       "status": "ok",
-      "postings_read": 23,
+      "postings_read": 22,
       "invalid_postings": 0,
       "capped": false
     },
@@ -141,7 +141,7 @@
     {
       "source": "Greenhouse:figma",
       "status": "ok",
-      "postings_read": 136,
+      "postings_read": 137,
       "invalid_postings": 0,
       "capped": false
     },
@@ -170,7 +170,7 @@
     {
       "source": "Smartrecruiters:Freshworks",
       "status": "ok",
-      "postings_read": 22,
+      "postings_read": 23,
       "invalid_postings": 0,
       "details_read": 0,
       "capped": false,
@@ -186,7 +186,7 @@
     {
       "source": "Smartrecruiters:SopraSteria1",
       "status": "ok",
-      "postings_read": 70,
+      "postings_read": 69,
       "invalid_postings": 0,
       "details_read": 0,
       "capped": false,
@@ -230,58 +230,53 @@
     },
     {
       "source": "Workday:redhat/jobs",
-      "status": "ok",
-      "postings_read": 24,
-      "details_read": 0,
-      "invalid_postings": 0,
-      "capped": false,
-      "detail_cap_reached": false,
-      "india_filter_applied": false,
-      "detail_errors": []
+      "status": "error",
+      "postings_read": 0,
+      "error": "Public endpoint returned HTTP 429",
+      "error_code": "http_error",
+      "http_status": 429
     },
     {
       "source": "Workday:paloaltonetworks/panwexternalcareers",
-      "status": "ok",
-      "postings_read": 139,
-      "details_read": 0,
-      "invalid_postings": 0,
-      "capped": false,
-      "detail_cap_reached": false,
-      "india_filter_applied": false,
-      "detail_errors": []
+      "status": "error",
+      "postings_read": 0,
+      "error": "Public endpoint returned HTTP 429",
+      "error_code": "http_error",
+      "http_status": 429
     },
     {
       "source": "Workday:cadence/External_Careers",
-      "status": "ok",
-      "postings_read": 17,
-      "details_read": 0,
-      "invalid_postings": 0,
-      "capped": false,
-      "detail_cap_reached": false,
-      "india_filter_applied": false,
-      "detail_errors": []
+      "status": "error",
+      "postings_read": 0,
+      "error": "Public endpoint returned HTTP 429",
+      "error_code": "http_error",
+      "http_status": 429
     },
     {
       "source": "Workday:expedia/search",
-      "status": "ok",
-      "postings_read": 17,
-      "details_read": 1,
-      "invalid_postings": 0,
+      "status": "partial",
+      "postings_read": 19,
+      "details_read": 2,
+      "invalid_postings": 1,
       "capped": false,
       "detail_cap_reached": false,
       "india_filter_applied": false,
-      "detail_errors": []
+      "detail_errors": [
+        {
+          "error": "Public endpoint returned HTTP 429",
+          "error_code": "http_error",
+          "http_status": 429
+        }
+      ],
+      "error": "Public endpoint returned HTTP 429"
     },
     {
       "source": "Workday:accenture/AccentureCareers",
-      "status": "ok",
-      "postings_read": 300,
-      "details_read": 0,
-      "invalid_postings": 0,
-      "capped": true,
-      "detail_cap_reached": false,
-      "india_filter_applied": true,
-      "detail_errors": []
+      "status": "error",
+      "postings_read": 0,
+      "error": "Public endpoint returned HTTP 429",
+      "error_code": "http_error",
+      "http_status": 429
     },
     {
       "source": "Workday:kyndryl/KyndrylEarlyCareers",
@@ -296,22 +291,11 @@
     },
     {
       "source": "Workday:kyndryl/KyndrylProfessionalCareers",
-      "status": "ok",
-      "postings_read": 0,
-      "details_read": 0,
-      "invalid_postings": 0,
-      "capped": false,
-      "detail_cap_reached": false,
-      "india_filter_applied": false,
-      "detail_errors": []
-    },
-    {
-      "source": "Workday:bah/BAH_Jobs",
       "status": "partial",
-      "postings_read": 300,
-      "details_read": 6,
-      "invalid_postings": 6,
-      "capped": true,
+      "postings_read": 1,
+      "details_read": 1,
+      "invalid_postings": 1,
+      "capped": false,
       "detail_cap_reached": false,
       "india_filter_applied": false,
       "detail_errors": [
@@ -319,41 +303,33 @@
           "error": "Public endpoint returned HTTP 429",
           "error_code": "http_error",
           "http_status": 429
-        },
-        {
-          "error": "Public endpoint returned HTTP 429",
-          "error_code": "http_error",
-          "http_status": 429
-        },
-        {
-          "error": "Public endpoint returned HTTP 429",
-          "error_code": "http_error",
-          "http_status": 429
         }
       ],
-      "error": "Public endpoint returned HTTP 429; Public endpoint returned HTTP 429; Public endpoint returned HTTP 429"
+      "error": "Public endpoint returned HTTP 429"
+    },
+    {
+      "source": "Workday:bah/BAH_Jobs",
+      "status": "error",
+      "postings_read": 0,
+      "error": "Public endpoint returned HTTP 429",
+      "error_code": "http_error",
+      "http_status": 429
     },
     {
       "source": "Workday:cnx/external_global",
-      "status": "ok",
-      "postings_read": 2,
-      "details_read": 0,
-      "invalid_postings": 0,
-      "capped": false,
-      "detail_cap_reached": false,
-      "india_filter_applied": true,
-      "detail_errors": []
+      "status": "error",
+      "postings_read": 0,
+      "error": "Public endpoint returned HTTP 429",
+      "error_code": "http_error",
+      "http_status": 429
     },
     {
       "source": "Workday:genpact/External_Careers",
-      "status": "ok",
-      "postings_read": 118,
-      "details_read": 0,
-      "invalid_postings": 0,
-      "capped": false,
-      "detail_cap_reached": false,
-      "india_filter_applied": false,
-      "detail_errors": []
+      "status": "error",
+      "postings_read": 0,
+      "error": "Public endpoint returned HTTP 429",
+      "error_code": "http_error",
+      "http_status": 429
     },
     {
       "source": "Gmail alerts",
@@ -363,26 +339,26 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "19:00 IST",
-    "runner_started_utc": "2026-12-02T11:56:35Z",
-    "collection_started_utc": "2026-12-02T11:56:39.256280+00:00",
-    "report_generated_utc": "2026-12-02T11:57:26.561358+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/46876151872"
+    "scheduled_target": "09:00 IST",
+    "runner_started_utc": "2026-12-03T02:54:15Z",
+    "collection_started_utc": "2026-12-03T02:54:20.900828+00:00",
+    "report_generated_utc": "2026-12-03T02:55:00.250867+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/47023416237"
   },
   "current_run": {
-    "unique_collected": 3574,
-    "checked": 3574,
+    "unique_collected": 3588,
+    "checked": 3588,
     "already_emailed": 0,
     "current_states": {
-      "Excluded": 3538,
-      "Review": 36
+      "Excluded": 3555,
+      "Review": 33
     },
     "filter_reasons": {
-      "skills": 3569,
-      "location": 2983,
-      "experience": 3427,
-      "date": 3231,
-      "role": 3271
+      "skills": 3583,
+      "location": 2999,
+      "experience": 3442,
+      "date": 3221,
+      "role": 3287
     }
   }
 }
