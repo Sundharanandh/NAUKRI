@@ -1,18 +1,18 @@
 {
-  "run_utc": "2026-12-05T21:24:22.748647+00:00",
-  "alert_links": 3492,
+  "run_utc": "2026-12-06T12:22:23.235150+00:00",
+  "alert_links": 3487,
   "pages_checked": 0,
-  "postings_evaluated": 3492,
+  "postings_evaluated": 3487,
   "new_matches_for_email": 0,
   "new_review_candidates_for_email": 0,
   "company_feeds_configured": 35,
   "tracker_totals": {
-    "Excluded": 5824,
+    "Excluded": 5826,
     "Review": 189
   },
   "preview": false,
   "email_alert_links": 0,
-  "company_board_jobs": 3492,
+  "company_board_jobs": 3487,
   "links_by_source": {
     "Greenhouse:airbnb": 191,
     "Greenhouse:cloudflare": 300,
@@ -26,17 +26,16 @@
     "Greenhouse:groww": 9,
     "Greenhouse:inmobi": 64,
     "Greenhouse:mongodb": 300,
-    "Greenhouse:qualtrics": 197,
+    "Greenhouse:qualtrics": 196,
     "Greenhouse:razorpaysoftwareprivatelimited": 16,
     "Greenhouse:stripe": 300,
     "Greenhouse:twilio": 103,
     "Lever:paytm": 184,
     "Smartrecruiters:BoschGroup": 300,
     "Smartrecruiters:Freshworks": 23,
-    "Smartrecruiters:Nagarro1": 193,
+    "Smartrecruiters:Nagarro1": 191,
     "Smartrecruiters:SGS": 14,
     "Smartrecruiters:SopraSteria1": 77,
-    "Workday:bah/BAH_Jobs": 2,
     "Workday:expedia/search": 1
   },
   "source_status": [
@@ -64,7 +63,7 @@
     {
       "source": "Greenhouse:qualtrics",
       "status": "ok",
-      "postings_read": 197,
+      "postings_read": 196,
       "invalid_postings": 0,
       "capped": false
     },
@@ -213,7 +212,7 @@
     {
       "source": "Smartrecruiters:Nagarro1",
       "status": "ok",
-      "postings_read": 193,
+      "postings_read": 191,
       "invalid_postings": 0,
       "details_read": 0,
       "capped": false,
@@ -242,7 +241,7 @@
     {
       "source": "Workday:paloaltonetworks/panwexternalcareers",
       "status": "ok",
-      "postings_read": 135,
+      "postings_read": 136,
       "details_read": 0,
       "invalid_postings": 0,
       "capped": false,
@@ -309,8 +308,8 @@
       "source": "Workday:bah/BAH_Jobs",
       "status": "partial",
       "postings_read": 300,
-      "details_read": 8,
-      "invalid_postings": 6,
+      "details_read": 9,
+      "invalid_postings": 9,
       "capped": true,
       "detail_cap_reached": false,
       "india_filter_applied": false,
@@ -363,26 +362,26 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "19:00 IST",
-    "runner_started_utc": "2026-12-05T21:24:15Z",
-    "collection_started_utc": "2026-12-05T21:24:22.748647+00:00",
-    "report_generated_utc": "2026-12-05T21:25:38.712313+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/47570967507"
+    "scheduled_target": "09:00 IST",
+    "runner_started_utc": "2026-12-06T12:22:18Z",
+    "collection_started_utc": "2026-12-06T12:22:23.235150+00:00",
+    "report_generated_utc": "2026-12-06T12:23:38.950830+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/47648869305"
   },
   "current_run": {
-    "unique_collected": 3492,
-    "checked": 3492,
+    "unique_collected": 3487,
+    "checked": 3487,
     "already_emailed": 0,
     "current_states": {
-      "Excluded": 3461,
+      "Excluded": 3456,
       "Review": 31
     },
     "filter_reasons": {
-      "skills": 3486,
-      "location": 2989,
-      "experience": 3349,
-      "date": 3055,
-      "role": 3188
+      "skills": 3481,
+      "location": 2983,
+      "experience": 3345,
+      "date": 3052,
+      "role": 3184
     }
   }
 }
