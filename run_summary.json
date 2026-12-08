@@ -1,32 +1,32 @@
 {
-  "run_utc": "2026-12-07T22:04:31.114387+00:00",
-  "alert_links": 3498,
+  "run_utc": "2026-12-08T03:06:18.533889+00:00",
+  "alert_links": 3505,
   "pages_checked": 0,
-  "postings_evaluated": 3498,
+  "postings_evaluated": 3505,
   "new_matches_for_email": 0,
   "new_review_candidates_for_email": 0,
   "company_feeds_configured": 35,
   "tracker_totals": {
-    "Excluded": 5924,
-    "Review": 188
+    "Excluded": 5945,
+    "Review": 187
   },
   "preview": false,
   "email_alert_links": 0,
-  "company_board_jobs": 3498,
+  "company_board_jobs": 3505,
   "links_by_source": {
-    "Greenhouse:airbnb": 193,
+    "Greenhouse:airbnb": 192,
     "Greenhouse:cloudflare": 300,
     "Greenhouse:commvault": 56,
     "Greenhouse:datadog": 300,
-    "Greenhouse:dropbox": 79,
+    "Greenhouse:dropbox": 83,
     "Greenhouse:elastic": 300,
-    "Greenhouse:epicgames": 119,
-    "Greenhouse:figma": 133,
-    "Greenhouse:gitlab": 227,
+    "Greenhouse:epicgames": 117,
+    "Greenhouse:figma": 137,
+    "Greenhouse:gitlab": 230,
     "Greenhouse:groww": 8,
-    "Greenhouse:inmobi": 66,
+    "Greenhouse:inmobi": 65,
     "Greenhouse:mongodb": 300,
-    "Greenhouse:qualtrics": 198,
+    "Greenhouse:qualtrics": 201,
     "Greenhouse:razorpaysoftwareprivatelimited": 15,
     "Greenhouse:stripe": 300,
     "Greenhouse:twilio": 105,
@@ -36,14 +36,13 @@
     "Smartrecruiters:Nagarro1": 191,
     "Smartrecruiters:SGS": 13,
     "Smartrecruiters:SopraSteria1": 81,
-    "Workday:bah/BAH_Jobs": 3,
     "Workday:expedia/search": 1
   },
   "source_status": [
     {
       "source": "Greenhouse:airbnb",
       "status": "ok",
-      "postings_read": 193,
+      "postings_read": 192,
       "invalid_postings": 0,
       "capped": false
     },
@@ -57,14 +56,14 @@
     {
       "source": "Greenhouse:dropbox",
       "status": "ok",
-      "postings_read": 79,
+      "postings_read": 83,
       "invalid_postings": 0,
       "capped": false
     },
     {
       "source": "Greenhouse:qualtrics",
       "status": "ok",
-      "postings_read": 198,
+      "postings_read": 201,
       "invalid_postings": 0,
       "capped": false
     },
@@ -113,7 +112,7 @@
     {
       "source": "Greenhouse:gitlab",
       "status": "ok",
-      "postings_read": 227,
+      "postings_read": 230,
       "invalid_postings": 0,
       "capped": false
     },
@@ -134,21 +133,21 @@
     {
       "source": "Greenhouse:inmobi",
       "status": "ok",
-      "postings_read": 66,
+      "postings_read": 65,
       "invalid_postings": 0,
       "capped": false
     },
     {
       "source": "Greenhouse:figma",
       "status": "ok",
-      "postings_read": 133,
+      "postings_read": 137,
       "invalid_postings": 0,
       "capped": false
     },
     {
       "source": "Greenhouse:epicgames",
       "status": "ok",
-      "postings_read": 119,
+      "postings_read": 117,
       "invalid_postings": 0,
       "capped": false
     },
@@ -242,7 +241,7 @@
     {
       "source": "Workday:paloaltonetworks/panwexternalcareers",
       "status": "ok",
-      "postings_read": 139,
+      "postings_read": 138,
       "details_read": 0,
       "invalid_postings": 0,
       "capped": false,
@@ -310,7 +309,7 @@
       "status": "partial",
       "postings_read": 300,
       "details_read": 8,
-      "invalid_postings": 5,
+      "invalid_postings": 8,
       "capped": true,
       "detail_cap_reached": false,
       "india_filter_applied": false,
@@ -363,26 +362,26 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "14:00 IST",
-    "runner_started_utc": "2026-12-07T22:04:23Z",
-    "collection_started_utc": "2026-12-07T22:04:31.114387+00:00",
-    "report_generated_utc": "2026-12-07T22:05:19.513840+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/47929959608"
+    "scheduled_target": "19:00 IST",
+    "runner_started_utc": "2026-12-08T03:06:08Z",
+    "collection_started_utc": "2026-12-08T03:06:18.533889+00:00",
+    "report_generated_utc": "2026-12-08T03:07:14.038644+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/47976098106"
   },
   "current_run": {
-    "unique_collected": 3498,
-    "checked": 3498,
+    "unique_collected": 3505,
+    "checked": 3505,
     "already_emailed": 0,
     "current_states": {
-      "Excluded": 3469,
-      "Review": 29
+      "Excluded": 3479,
+      "Review": 26
     },
     "filter_reasons": {
-      "skills": 3492,
-      "location": 2989,
-      "experience": 3354,
-      "date": 3055,
-      "role": 3195
+      "skills": 3499,
+      "location": 2997,
+      "experience": 3362,
+      "date": 3056,
+      "role": 3205
     }
   }
 }
