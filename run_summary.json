@@ -1,48 +1,49 @@
 {
-  "run_utc": "2026-12-08T20:46:45.260666+00:00",
-  "alert_links": 3496,
+  "run_utc": "2026-12-09T00:14:26.671664+00:00",
+  "alert_links": 3501,
   "pages_checked": 0,
-  "postings_evaluated": 3496,
+  "postings_evaluated": 3501,
   "new_matches_for_email": 0,
   "new_review_candidates_for_email": 0,
   "company_feeds_configured": 35,
   "tracker_totals": {
-    "Excluded": 6035,
-    "Review": 189
+    "Excluded": 6043,
+    "Review": 196
   },
   "preview": false,
   "email_alert_links": 0,
-  "company_board_jobs": 3496,
+  "company_board_jobs": 3501,
   "links_by_source": {
-    "Greenhouse:airbnb": 186,
+    "Greenhouse:airbnb": 185,
     "Greenhouse:cloudflare": 300,
     "Greenhouse:commvault": 58,
     "Greenhouse:datadog": 300,
     "Greenhouse:dropbox": 83,
     "Greenhouse:elastic": 300,
-    "Greenhouse:epicgames": 116,
-    "Greenhouse:figma": 139,
-    "Greenhouse:gitlab": 230,
+    "Greenhouse:epicgames": 113,
+    "Greenhouse:figma": 141,
+    "Greenhouse:gitlab": 232,
     "Greenhouse:groww": 10,
-    "Greenhouse:inmobi": 65,
+    "Greenhouse:inmobi": 64,
     "Greenhouse:mongodb": 300,
-    "Greenhouse:qualtrics": 204,
+    "Greenhouse:qualtrics": 205,
     "Greenhouse:razorpaysoftwareprivatelimited": 14,
     "Greenhouse:stripe": 300,
-    "Greenhouse:twilio": 98,
+    "Greenhouse:twilio": 100,
     "Lever:paytm": 189,
     "Smartrecruiters:BoschGroup": 300,
     "Smartrecruiters:Freshworks": 24,
     "Smartrecruiters:Nagarro1": 187,
     "Smartrecruiters:SGS": 11,
     "Smartrecruiters:SopraSteria1": 81,
+    "Workday:bah/BAH_Jobs": 3,
     "Workday:expedia/search": 1
   },
   "source_status": [
     {
       "source": "Greenhouse:airbnb",
       "status": "ok",
-      "postings_read": 186,
+      "postings_read": 185,
       "invalid_postings": 0,
       "capped": false
     },
@@ -63,7 +64,7 @@
     {
       "source": "Greenhouse:qualtrics",
       "status": "ok",
-      "postings_read": 204,
+      "postings_read": 205,
       "invalid_postings": 0,
       "capped": false
     },
@@ -105,14 +106,14 @@
     {
       "source": "Greenhouse:twilio",
       "status": "ok",
-      "postings_read": 98,
+      "postings_read": 100,
       "invalid_postings": 0,
       "capped": false
     },
     {
       "source": "Greenhouse:gitlab",
       "status": "ok",
-      "postings_read": 230,
+      "postings_read": 232,
       "invalid_postings": 0,
       "capped": false
     },
@@ -133,21 +134,21 @@
     {
       "source": "Greenhouse:inmobi",
       "status": "ok",
-      "postings_read": 65,
+      "postings_read": 64,
       "invalid_postings": 0,
       "capped": false
     },
     {
       "source": "Greenhouse:figma",
       "status": "ok",
-      "postings_read": 139,
+      "postings_read": 141,
       "invalid_postings": 0,
       "capped": false
     },
     {
       "source": "Greenhouse:epicgames",
       "status": "ok",
-      "postings_read": 116,
+      "postings_read": 113,
       "invalid_postings": 0,
       "capped": false
     },
@@ -308,8 +309,8 @@
       "source": "Workday:bah/BAH_Jobs",
       "status": "partial",
       "postings_read": 300,
-      "details_read": 9,
-      "invalid_postings": 9,
+      "details_read": 11,
+      "invalid_postings": 8,
       "capped": true,
       "detail_cap_reached": false,
       "india_filter_applied": false,
@@ -362,26 +363,26 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "14:00 IST",
-    "runner_started_utc": "2026-12-08T20:46:39Z",
-    "collection_started_utc": "2026-12-08T20:46:45.260666+00:00",
-    "report_generated_utc": "2026-12-08T20:47:44.583071+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/48157608656"
+    "scheduled_target": "19:00 IST",
+    "runner_started_utc": "2026-12-09T00:14:22Z",
+    "collection_started_utc": "2026-12-09T00:14:26.671664+00:00",
+    "report_generated_utc": "2026-12-09T00:15:32.113497+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/48194177504"
   },
   "current_run": {
-    "unique_collected": 3496,
-    "checked": 3496,
+    "unique_collected": 3501,
+    "checked": 3501,
     "already_emailed": 0,
     "current_states": {
-      "Excluded": 3466,
-      "Review": 30
+      "Excluded": 3464,
+      "Review": 37
     },
     "filter_reasons": {
-      "skills": 3490,
-      "location": 2992,
-      "experience": 3359,
-      "date": 3018,
-      "role": 3198
+      "skills": 3495,
+      "location": 2998,
+      "experience": 3362,
+      "date": 3021,
+      "role": 3193
     }
   }
 }
