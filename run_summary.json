@@ -1,24 +1,24 @@
 {
-  "run_utc": "2026-12-13T05:19:33.213588+00:00",
-  "alert_links": 3532,
+  "run_utc": "2026-12-13T18:13:11.435873+00:00",
+  "alert_links": 3534,
   "pages_checked": 0,
-  "postings_evaluated": 3532,
+  "postings_evaluated": 3534,
   "new_matches_for_email": 0,
   "new_review_candidates_for_email": 0,
   "company_feeds_configured": 35,
   "tracker_totals": {
-    "Excluded": 6381,
-    "Review": 197
+    "Excluded": 6389,
+    "Review": 196
   },
   "preview": false,
   "email_alert_links": 0,
-  "company_board_jobs": 3532,
+  "company_board_jobs": 3534,
   "links_by_source": {
     "Greenhouse:airbnb": 179,
     "Greenhouse:cloudflare": 300,
     "Greenhouse:commvault": 62,
     "Greenhouse:datadog": 300,
-    "Greenhouse:dropbox": 91,
+    "Greenhouse:dropbox": 89,
     "Greenhouse:elastic": 300,
     "Greenhouse:epicgames": 106,
     "Greenhouse:figma": 147,
@@ -30,11 +30,11 @@
     "Greenhouse:razorpaysoftwareprivatelimited": 20,
     "Greenhouse:stripe": 300,
     "Greenhouse:twilio": 111,
-    "Lever:paytm": 190,
+    "Lever:paytm": 191,
     "Smartrecruiters:BoschGroup": 300,
     "Smartrecruiters:Freshworks": 24,
     "Smartrecruiters:Nagarro1": 188,
-    "Smartrecruiters:SGS": 9,
+    "Smartrecruiters:SGS": 12,
     "Smartrecruiters:SopraSteria1": 83,
     "Workday:genpact/External_Careers": 1
   },
@@ -56,7 +56,7 @@
     {
       "source": "Greenhouse:dropbox",
       "status": "ok",
-      "postings_read": 91,
+      "postings_read": 89,
       "invalid_postings": 0,
       "capped": false
     },
@@ -178,7 +178,7 @@
     {
       "source": "Lever:paytm",
       "status": "ok",
-      "postings_read": 190,
+      "postings_read": 191,
       "invalid_postings": 0,
       "capped": false
     },
@@ -221,7 +221,7 @@
     {
       "source": "Smartrecruiters:SGS",
       "status": "ok",
-      "postings_read": 9,
+      "postings_read": 12,
       "invalid_postings": 0,
       "details_read": 0,
       "capped": false,
@@ -353,7 +353,7 @@
     {
       "source": "Workday:genpact/External_Careers",
       "status": "ok",
-      "postings_read": 140,
+      "postings_read": 139,
       "details_read": 1,
       "invalid_postings": 0,
       "capped": false,
@@ -369,26 +369,26 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "19:00 IST",
-    "runner_started_utc": "2026-12-13T05:19:29Z",
-    "collection_started_utc": "2026-12-13T05:19:33.213588+00:00",
-    "report_generated_utc": "2026-12-13T05:20:17.040666+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/49071030730"
+    "scheduled_target": "09:00 IST",
+    "runner_started_utc": "2026-12-13T18:13:06Z",
+    "collection_started_utc": "2026-12-13T18:13:11.435873+00:00",
+    "report_generated_utc": "2026-12-13T18:14:00.507956+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/49145354362"
   },
   "current_run": {
-    "unique_collected": 3532,
-    "checked": 3532,
+    "unique_collected": 3534,
+    "checked": 3534,
     "already_emailed": 0,
     "current_states": {
-      "Excluded": 3500,
-      "Review": 32
+      "Excluded": 3503,
+      "Review": 31
     },
     "filter_reasons": {
-      "skills": 3526,
-      "location": 3023,
-      "experience": 3390,
-      "date": 3059,
-      "role": 3233
+      "skills": 3528,
+      "location": 3025,
+      "experience": 3392,
+      "date": 3056,
+      "role": 3237
     }
   }
 }
