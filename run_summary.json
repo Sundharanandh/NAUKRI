@@ -1,28 +1,28 @@
 {
-  "run_utc": "2026-12-14T00:02:23.915162+00:00",
-  "alert_links": 3537,
+  "run_utc": "2026-12-14T04:30:44.303708+00:00",
+  "alert_links": 3534,
   "pages_checked": 0,
-  "postings_evaluated": 3537,
+  "postings_evaluated": 3534,
   "new_matches_for_email": 0,
   "new_review_candidates_for_email": 0,
   "company_feeds_configured": 35,
   "tracker_totals": {
-    "Excluded": 6426,
-    "Review": 200
+    "Excluded": 6428,
+    "Review": 201
   },
   "preview": false,
   "email_alert_links": 0,
-  "company_board_jobs": 3537,
+  "company_board_jobs": 3534,
   "links_by_source": {
-    "Greenhouse:airbnb": 179,
+    "Greenhouse:airbnb": 178,
     "Greenhouse:cloudflare": 300,
     "Greenhouse:commvault": 62,
     "Greenhouse:datadog": 300,
     "Greenhouse:dropbox": 89,
     "Greenhouse:elastic": 300,
     "Greenhouse:epicgames": 106,
-    "Greenhouse:figma": 147,
-    "Greenhouse:gitlab": 229,
+    "Greenhouse:figma": 146,
+    "Greenhouse:gitlab": 230,
     "Greenhouse:groww": 11,
     "Greenhouse:inmobi": 68,
     "Greenhouse:mongodb": 300,
@@ -36,14 +36,14 @@
     "Smartrecruiters:Nagarro1": 188,
     "Smartrecruiters:SGS": 12,
     "Smartrecruiters:SopraSteria1": 83,
-    "Workday:bah/BAH_Jobs": 3,
-    "Workday:genpact/External_Careers": 1
+    "Workday:genpact/External_Careers": 1,
+    "Workday:kyndryl/KyndrylProfessionalCareers": 1
   },
   "source_status": [
     {
       "source": "Greenhouse:airbnb",
       "status": "ok",
-      "postings_read": 179,
+      "postings_read": 178,
       "invalid_postings": 0,
       "capped": false
     },
@@ -113,7 +113,7 @@
     {
       "source": "Greenhouse:gitlab",
       "status": "ok",
-      "postings_read": 229,
+      "postings_read": 230,
       "invalid_postings": 0,
       "capped": false
     },
@@ -141,7 +141,7 @@
     {
       "source": "Greenhouse:figma",
       "status": "ok",
-      "postings_read": 147,
+      "postings_read": 146,
       "invalid_postings": 0,
       "capped": false
     },
@@ -296,28 +296,21 @@
     },
     {
       "source": "Workday:kyndryl/KyndrylProfessionalCareers",
-      "status": "partial",
+      "status": "ok",
       "postings_read": 3,
       "details_read": 1,
-      "invalid_postings": 1,
+      "invalid_postings": 0,
       "capped": false,
       "detail_cap_reached": false,
       "india_filter_applied": true,
-      "detail_errors": [
-        {
-          "error": "Public endpoint returned HTTP 429",
-          "error_code": "http_error",
-          "http_status": 429
-        }
-      ],
-      "error": "Public endpoint returned HTTP 429"
+      "detail_errors": []
     },
     {
       "source": "Workday:bah/BAH_Jobs",
       "status": "partial",
       "postings_read": 300,
       "details_read": 6,
-      "invalid_postings": 3,
+      "invalid_postings": 6,
       "capped": true,
       "detail_cap_reached": false,
       "india_filter_applied": false,
@@ -370,26 +363,26 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "14:00 IST",
-    "runner_started_utc": "2026-12-14T00:02:19Z",
-    "collection_started_utc": "2026-12-14T00:02:23.915162+00:00",
-    "report_generated_utc": "2026-12-14T00:03:03.271580+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/49182338089"
+    "scheduled_target": "19:00 IST",
+    "runner_started_utc": "2026-12-14T04:30:40Z",
+    "collection_started_utc": "2026-12-14T04:30:44.303708+00:00",
+    "report_generated_utc": "2026-12-14T04:31:31.696064+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/49212790593"
   },
   "current_run": {
-    "unique_collected": 3537,
-    "checked": 3537,
+    "unique_collected": 3534,
+    "checked": 3534,
     "already_emailed": 0,
     "current_states": {
-      "Excluded": 3502,
-      "Review": 35
+      "Excluded": 3498,
+      "Review": 36
     },
     "filter_reasons": {
-      "skills": 3530,
-      "location": 3026,
-      "experience": 3395,
-      "date": 3022,
-      "role": 3235
+      "skills": 3528,
+      "location": 3023,
+      "experience": 3392,
+      "date": 3020,
+      "role": 3233
     }
   }
 }
