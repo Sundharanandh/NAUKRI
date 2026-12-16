@@ -1,18 +1,18 @@
 {
-  "run_utc": "2026-12-15T23:38:40.787782+00:00",
-  "alert_links": 3541,
+  "run_utc": "2026-12-16T03:53:30.132962+00:00",
+  "alert_links": 3545,
   "pages_checked": 0,
-  "postings_evaluated": 3541,
+  "postings_evaluated": 3545,
   "new_matches_for_email": 0,
   "new_review_candidates_for_email": 0,
   "company_feeds_configured": 35,
   "tracker_totals": {
-    "Excluded": 6685,
-    "Review": 201
+    "Excluded": 6699,
+    "Review": 196
   },
   "preview": false,
   "email_alert_links": 0,
-  "company_board_jobs": 3541,
+  "company_board_jobs": 3545,
   "links_by_source": {
     "Greenhouse:airbnb": 172,
     "Greenhouse:cloudflare": 300,
@@ -22,21 +22,21 @@
     "Greenhouse:elastic": 300,
     "Greenhouse:epicgames": 105,
     "Greenhouse:figma": 153,
-    "Greenhouse:gitlab": 235,
+    "Greenhouse:gitlab": 236,
     "Greenhouse:groww": 9,
-    "Greenhouse:inmobi": 67,
+    "Greenhouse:inmobi": 66,
     "Greenhouse:mongodb": 300,
     "Greenhouse:qualtrics": 225,
-    "Greenhouse:razorpaysoftwareprivatelimited": 25,
+    "Greenhouse:razorpaysoftwareprivatelimited": 26,
     "Greenhouse:stripe": 300,
     "Greenhouse:twilio": 102,
     "Lever:paytm": 192,
     "Smartrecruiters:BoschGroup": 300,
     "Smartrecruiters:Freshworks": 25,
-    "Smartrecruiters:Nagarro1": 191,
+    "Smartrecruiters:Nagarro1": 190,
     "Smartrecruiters:SGS": 12,
     "Smartrecruiters:SopraSteria1": 79,
-    "Workday:bah/BAH_Jobs": 2,
+    "Workday:bah/BAH_Jobs": 6,
     "Workday:expedia/search": 2,
     "Workday:genpact/External_Careers": 2
   },
@@ -114,14 +114,14 @@
     {
       "source": "Greenhouse:gitlab",
       "status": "ok",
-      "postings_read": 235,
+      "postings_read": 236,
       "invalid_postings": 0,
       "capped": false
     },
     {
       "source": "Greenhouse:razorpaysoftwareprivatelimited",
       "status": "ok",
-      "postings_read": 25,
+      "postings_read": 26,
       "invalid_postings": 0,
       "capped": false
     },
@@ -135,7 +135,7 @@
     {
       "source": "Greenhouse:inmobi",
       "status": "ok",
-      "postings_read": 67,
+      "postings_read": 66,
       "invalid_postings": 0,
       "capped": false
     },
@@ -214,7 +214,7 @@
     {
       "source": "Smartrecruiters:Nagarro1",
       "status": "ok",
-      "postings_read": 191,
+      "postings_read": 190,
       "invalid_postings": 0,
       "details_read": 0,
       "capped": false,
@@ -243,7 +243,7 @@
     {
       "source": "Workday:paloaltonetworks/panwexternalcareers",
       "status": "ok",
-      "postings_read": 146,
+      "postings_read": 145,
       "details_read": 0,
       "invalid_postings": 0,
       "capped": false,
@@ -265,7 +265,7 @@
     {
       "source": "Workday:expedia/search",
       "status": "ok",
-      "postings_read": 16,
+      "postings_read": 17,
       "details_read": 2,
       "invalid_postings": 0,
       "capped": false,
@@ -315,31 +315,14 @@
     },
     {
       "source": "Workday:bah/BAH_Jobs",
-      "status": "partial",
+      "status": "ok",
       "postings_read": 300,
       "details_read": 6,
-      "invalid_postings": 4,
+      "invalid_postings": 0,
       "capped": true,
       "detail_cap_reached": false,
       "india_filter_applied": false,
-      "detail_errors": [
-        {
-          "error": "Public endpoint returned HTTP 429",
-          "error_code": "http_error",
-          "http_status": 429
-        },
-        {
-          "error": "Public endpoint returned HTTP 429",
-          "error_code": "http_error",
-          "http_status": 429
-        },
-        {
-          "error": "Public endpoint returned HTTP 429",
-          "error_code": "http_error",
-          "http_status": 429
-        }
-      ],
-      "error": "Public endpoint returned HTTP 429; Public endpoint returned HTTP 429; Public endpoint returned HTTP 429"
+      "detail_errors": []
     },
     {
       "source": "Workday:cnx/external_global",
@@ -378,25 +361,25 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "09:00 IST",
-    "runner_started_utc": "2026-12-15T23:38:29Z",
-    "collection_started_utc": "2026-12-15T23:38:40.787782+00:00",
-    "report_generated_utc": "2026-12-15T23:39:28.780360+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/49675703558"
+    "scheduled_target": "14:00 IST",
+    "runner_started_utc": "2026-12-16T03:53:20Z",
+    "collection_started_utc": "2026-12-16T03:53:30.132962+00:00",
+    "report_generated_utc": "2026-12-16T03:54:17.610624+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/49713688383"
   },
   "current_run": {
-    "unique_collected": 3541,
-    "checked": 3541,
+    "unique_collected": 3545,
+    "checked": 3545,
     "already_emailed": 0,
     "current_states": {
-      "Excluded": 3505,
-      "Review": 36
+      "Excluded": 3514,
+      "Review": 31
     },
     "filter_reasons": {
-      "skills": 3534,
-      "location": 3021,
-      "experience": 3388,
-      "date": 3039,
+      "skills": 3538,
+      "location": 3024,
+      "experience": 3392,
+      "date": 3046,
       "role": 3246
     }
   }
