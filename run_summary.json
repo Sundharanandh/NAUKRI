@@ -1,18 +1,18 @@
 {
-  "run_utc": "2026-12-19T14:30:01.455330+00:00",
-  "alert_links": 3212,
+  "run_utc": "2026-12-19T17:46:18.621062+00:00",
+  "alert_links": 3215,
   "pages_checked": 0,
-  "postings_evaluated": 3212,
+  "postings_evaluated": 3215,
   "new_matches_for_email": 0,
   "new_review_candidates_for_email": 0,
   "company_feeds_configured": 35,
   "tracker_totals": {
-    "Excluded": 6951,
-    "Review": 208
+    "Excluded": 6953,
+    "Review": 207
   },
   "preview": false,
   "email_alert_links": 0,
-  "company_board_jobs": 3212,
+  "company_board_jobs": 3215,
   "links_by_source": {
     "Greenhouse:airbnb": 189,
     "Greenhouse:commvault": 55,
@@ -25,7 +25,7 @@
     "Greenhouse:groww": 10,
     "Greenhouse:inmobi": 56,
     "Greenhouse:mongodb": 300,
-    "Greenhouse:qualtrics": 211,
+    "Greenhouse:qualtrics": 212,
     "Greenhouse:razorpaysoftwareprivatelimited": 25,
     "Greenhouse:stripe": 300,
     "Greenhouse:twilio": 103,
@@ -35,6 +35,8 @@
     "Smartrecruiters:Nagarro1": 186,
     "Smartrecruiters:SGS": 12,
     "Smartrecruiters:SopraSteria1": 88,
+    "Workday:bah/BAH_Jobs": 1,
+    "Workday:cnx/external_global": 1,
     "Workday:expedia/search": 1
   },
   "source_status": [
@@ -62,7 +64,7 @@
     {
       "source": "Greenhouse:qualtrics",
       "status": "ok",
-      "postings_read": 211,
+      "postings_read": 212,
       "invalid_postings": 0,
       "capped": false
     },
@@ -239,19 +241,32 @@
     },
     {
       "source": "Workday:paloaltonetworks/panwexternalcareers",
-      "status": "error",
-      "postings_read": 0,
-      "error": "Public endpoint returned HTTP 429",
-      "error_code": "http_error",
-      "http_status": 429
+      "status": "partial",
+      "postings_read": 147,
+      "details_read": 1,
+      "invalid_postings": 1,
+      "capped": false,
+      "detail_cap_reached": false,
+      "india_filter_applied": false,
+      "detail_errors": [
+        {
+          "error": "Public endpoint returned HTTP 429",
+          "error_code": "http_error",
+          "http_status": 429
+        }
+      ],
+      "error": "Public endpoint returned HTTP 429"
     },
     {
       "source": "Workday:cadence/External_Careers",
-      "status": "error",
-      "postings_read": 0,
-      "error": "Public endpoint returned HTTP 429",
-      "error_code": "http_error",
-      "http_status": 429
+      "status": "ok",
+      "postings_read": 16,
+      "details_read": 0,
+      "invalid_postings": 0,
+      "capped": false,
+      "detail_cap_reached": false,
+      "india_filter_applied": false,
+      "detail_errors": []
     },
     {
       "source": "Workday:expedia/search",
@@ -299,19 +314,42 @@
     },
     {
       "source": "Workday:bah/BAH_Jobs",
-      "status": "error",
-      "postings_read": 0,
-      "error": "Public endpoint returned HTTP 429",
-      "error_code": "http_error",
-      "http_status": 429
+      "status": "partial",
+      "postings_read": 300,
+      "details_read": 9,
+      "invalid_postings": 8,
+      "capped": true,
+      "detail_cap_reached": false,
+      "india_filter_applied": false,
+      "detail_errors": [
+        {
+          "error": "Public endpoint returned HTTP 429",
+          "error_code": "http_error",
+          "http_status": 429
+        },
+        {
+          "error": "Public endpoint returned HTTP 429",
+          "error_code": "http_error",
+          "http_status": 429
+        },
+        {
+          "error": "Public endpoint returned HTTP 429",
+          "error_code": "http_error",
+          "http_status": 429
+        }
+      ],
+      "error": "Public endpoint returned HTTP 429; Public endpoint returned HTTP 429; Public endpoint returned HTTP 429"
     },
     {
       "source": "Workday:cnx/external_global",
-      "status": "error",
-      "postings_read": 0,
-      "error": "Public endpoint returned HTTP 429",
-      "error_code": "http_error",
-      "http_status": 429
+      "status": "ok",
+      "postings_read": 4,
+      "details_read": 1,
+      "invalid_postings": 0,
+      "capped": false,
+      "detail_cap_reached": false,
+      "india_filter_applied": true,
+      "detail_errors": []
     },
     {
       "source": "Workday:genpact/External_Careers",
@@ -332,26 +370,26 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "14:00 IST",
-    "runner_started_utc": "2026-12-19T14:29:57Z",
-    "collection_started_utc": "2026-12-19T14:30:01.455330+00:00",
-    "report_generated_utc": "2026-12-19T14:30:43.107648+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/50499093130"
+    "scheduled_target": "19:00 IST",
+    "runner_started_utc": "2026-12-19T17:46:14Z",
+    "collection_started_utc": "2026-12-19T17:46:18.621062+00:00",
+    "report_generated_utc": "2026-12-19T17:47:13.853743+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/50519236859"
   },
   "current_run": {
-    "unique_collected": 3212,
-    "checked": 3212,
+    "unique_collected": 3215,
+    "checked": 3215,
     "already_emailed": 0,
     "current_states": {
-      "Excluded": 3183,
+      "Excluded": 3186,
       "Review": 29
     },
     "filter_reasons": {
-      "skills": 3204,
-      "location": 2686,
-      "experience": 3081,
-      "date": 2776,
-      "role": 2966
+      "skills": 3207,
+      "location": 2688,
+      "experience": 3084,
+      "date": 2780,
+      "role": 2967
     }
   }
 }
