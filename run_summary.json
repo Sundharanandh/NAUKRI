@@ -1,8 +1,8 @@
 {
-  "run_utc": "2026-12-26T10:28:52.373806+00:00",
-  "alert_links": 3530,
+  "run_utc": "2026-12-26T15:10:08.361669+00:00",
+  "alert_links": 3532,
   "pages_checked": 0,
-  "postings_evaluated": 3530,
+  "postings_evaluated": 3532,
   "new_matches_for_email": 0,
   "new_review_candidates_for_email": 0,
   "company_feeds_configured": 35,
@@ -12,7 +12,7 @@
   },
   "preview": false,
   "email_alert_links": 0,
-  "company_board_jobs": 3530,
+  "company_board_jobs": 3532,
   "links_by_source": {
     "Greenhouse:airbnb": 198,
     "Greenhouse:cloudflare": 300,
@@ -36,6 +36,7 @@
     "Smartrecruiters:Nagarro1": 184,
     "Smartrecruiters:SGS": 11,
     "Smartrecruiters:SopraSteria1": 84,
+    "Workday:bah/BAH_Jobs": 2,
     "Workday:genpact/External_Careers": 1
   },
   "source_status": [
@@ -229,19 +230,25 @@
     },
     {
       "source": "Workday:redhat/jobs",
-      "status": "error",
-      "postings_read": 0,
-      "error": "Public endpoint returned HTTP 429",
-      "error_code": "http_error",
-      "http_status": 429
+      "status": "ok",
+      "postings_read": 29,
+      "details_read": 0,
+      "invalid_postings": 0,
+      "capped": false,
+      "detail_cap_reached": false,
+      "india_filter_applied": false,
+      "detail_errors": []
     },
     {
       "source": "Workday:paloaltonetworks/panwexternalcareers",
-      "status": "error",
-      "postings_read": 0,
-      "error": "Public endpoint returned HTTP 429",
-      "error_code": "http_error",
-      "http_status": 429
+      "status": "ok",
+      "postings_read": 146,
+      "details_read": 0,
+      "invalid_postings": 0,
+      "capped": false,
+      "detail_cap_reached": false,
+      "india_filter_applied": false,
+      "detail_errors": []
     },
     {
       "source": "Workday:cadence/External_Careers",
@@ -267,11 +274,14 @@
     },
     {
       "source": "Workday:accenture/AccentureCareers",
-      "status": "error",
-      "postings_read": 0,
-      "error": "Public endpoint returned HTTP 429",
-      "error_code": "http_error",
-      "http_status": 429
+      "status": "ok",
+      "postings_read": 300,
+      "details_read": 0,
+      "invalid_postings": 0,
+      "capped": true,
+      "detail_cap_reached": false,
+      "india_filter_applied": true,
+      "detail_errors": []
     },
     {
       "source": "Workday:kyndryl/KyndrylEarlyCareers",
@@ -286,19 +296,37 @@
     },
     {
       "source": "Workday:kyndryl/KyndrylProfessionalCareers",
-      "status": "error",
+      "status": "ok",
       "postings_read": 0,
-      "error": "Public endpoint returned HTTP 429",
-      "error_code": "http_error",
-      "http_status": 429
+      "details_read": 0,
+      "invalid_postings": 0,
+      "capped": false,
+      "detail_cap_reached": false,
+      "india_filter_applied": false,
+      "detail_errors": []
     },
     {
       "source": "Workday:bah/BAH_Jobs",
-      "status": "error",
-      "postings_read": 0,
-      "error": "Public endpoint returned HTTP 429",
-      "error_code": "http_error",
-      "http_status": 429
+      "status": "partial",
+      "postings_read": 300,
+      "details_read": 4,
+      "invalid_postings": 2,
+      "capped": true,
+      "detail_cap_reached": false,
+      "india_filter_applied": false,
+      "detail_errors": [
+        {
+          "error": "Public endpoint returned HTTP 429",
+          "error_code": "http_error",
+          "http_status": 429
+        },
+        {
+          "error": "Public endpoint returned HTTP 429",
+          "error_code": "http_error",
+          "http_status": 429
+        }
+      ],
+      "error": "Public endpoint returned HTTP 429; Public endpoint returned HTTP 429"
     },
     {
       "source": "Workday:cnx/external_global",
@@ -330,24 +358,24 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "09:00 IST",
-    "runner_started_utc": "2026-12-26T10:28:48Z",
-    "collection_started_utc": "2026-12-26T10:28:52.373806+00:00",
-    "report_generated_utc": "2026-12-26T10:29:23.371665+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/51934752717"
+    "scheduled_target": "14:00 IST",
+    "runner_started_utc": "2026-12-26T15:10:02Z",
+    "collection_started_utc": "2026-12-26T15:10:08.361669+00:00",
+    "report_generated_utc": "2026-12-26T15:10:53.007857+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/51966024634"
   },
   "current_run": {
-    "unique_collected": 3530,
-    "checked": 3530,
+    "unique_collected": 3532,
+    "checked": 3532,
     "already_emailed": 0,
     "current_states": {
-      "Excluded": 3512,
+      "Excluded": 3514,
       "Review": 18
     },
     "filter_reasons": {
-      "skills": 3521,
-      "location": 3008,
-      "experience": 3384,
+      "skills": 3523,
+      "location": 3010,
+      "experience": 3386,
       "date": 3303,
       "role": 3226
     }
