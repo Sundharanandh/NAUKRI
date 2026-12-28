@@ -1,18 +1,18 @@
 {
-  "run_utc": "2026-12-27T18:32:41.963068+00:00",
-  "alert_links": 3526,
+  "run_utc": "2026-12-28T12:07:10.357975+00:00",
+  "alert_links": 3527,
   "pages_checked": 0,
-  "postings_evaluated": 3526,
+  "postings_evaluated": 3527,
   "new_matches_for_email": 0,
   "new_review_candidates_for_email": 0,
   "company_feeds_configured": 35,
   "tracker_totals": {
-    "Excluded": 7271,
+    "Excluded": 7279,
     "Review": 184
   },
   "preview": false,
   "email_alert_links": 0,
-  "company_board_jobs": 3526,
+  "company_board_jobs": 3527,
   "links_by_source": {
     "Greenhouse:airbnb": 198,
     "Greenhouse:cloudflare": 300,
@@ -22,21 +22,20 @@
     "Greenhouse:elastic": 300,
     "Greenhouse:epicgames": 105,
     "Greenhouse:figma": 152,
-    "Greenhouse:gitlab": 246,
+    "Greenhouse:gitlab": 245,
     "Greenhouse:groww": 8,
     "Greenhouse:inmobi": 55,
     "Greenhouse:mongodb": 300,
     "Greenhouse:qualtrics": 207,
-    "Greenhouse:razorpaysoftwareprivatelimited": 19,
+    "Greenhouse:razorpaysoftwareprivatelimited": 24,
     "Greenhouse:stripe": 300,
     "Greenhouse:twilio": 111,
     "Lever:paytm": 187,
     "Smartrecruiters:BoschGroup": 300,
     "Smartrecruiters:Freshworks": 26,
     "Smartrecruiters:Nagarro1": 182,
-    "Smartrecruiters:SGS": 11,
-    "Smartrecruiters:SopraSteria1": 84,
-    "Workday:genpact/External_Careers": 1
+    "Smartrecruiters:SGS": 10,
+    "Smartrecruiters:SopraSteria1": 83
   },
   "source_status": [
     {
@@ -112,14 +111,14 @@
     {
       "source": "Greenhouse:gitlab",
       "status": "ok",
-      "postings_read": 246,
+      "postings_read": 245,
       "invalid_postings": 0,
       "capped": false
     },
     {
       "source": "Greenhouse:razorpaysoftwareprivatelimited",
       "status": "ok",
-      "postings_read": 19,
+      "postings_read": 24,
       "invalid_postings": 0,
       "capped": false
     },
@@ -185,7 +184,7 @@
     {
       "source": "Smartrecruiters:SopraSteria1",
       "status": "ok",
-      "postings_read": 84,
+      "postings_read": 83,
       "invalid_postings": 0,
       "details_read": 2,
       "capped": false,
@@ -221,7 +220,7 @@
     {
       "source": "Smartrecruiters:SGS",
       "status": "ok",
-      "postings_read": 11,
+      "postings_read": 10,
       "invalid_postings": 0,
       "details_read": 0,
       "capped": false,
@@ -229,11 +228,14 @@
     },
     {
       "source": "Workday:redhat/jobs",
-      "status": "error",
-      "postings_read": 0,
-      "error": "Public endpoint returned HTTP 429",
-      "error_code": "http_error",
-      "http_status": 429
+      "status": "ok",
+      "postings_read": 28,
+      "details_read": 0,
+      "invalid_postings": 0,
+      "capped": false,
+      "detail_cap_reached": false,
+      "india_filter_applied": false,
+      "detail_errors": []
     },
     {
       "source": "Workday:paloaltonetworks/panwexternalcareers",
@@ -245,16 +247,19 @@
     },
     {
       "source": "Workday:cadence/External_Careers",
-      "status": "error",
-      "postings_read": 0,
-      "error": "Public endpoint returned HTTP 429",
-      "error_code": "http_error",
-      "http_status": 429
+      "status": "ok",
+      "postings_read": 15,
+      "details_read": 0,
+      "invalid_postings": 0,
+      "capped": false,
+      "detail_cap_reached": false,
+      "india_filter_applied": false,
+      "detail_errors": []
     },
     {
       "source": "Workday:expedia/search",
       "status": "ok",
-      "postings_read": 17,
+      "postings_read": 16,
       "details_read": 0,
       "invalid_postings": 0,
       "capped": false,
@@ -272,11 +277,14 @@
     },
     {
       "source": "Workday:kyndryl/KyndrylEarlyCareers",
-      "status": "error",
+      "status": "ok",
       "postings_read": 0,
-      "error": "Public endpoint returned HTTP 429",
-      "error_code": "http_error",
-      "http_status": 429
+      "details_read": 0,
+      "invalid_postings": 0,
+      "capped": false,
+      "detail_cap_reached": false,
+      "india_filter_applied": false,
+      "detail_errors": []
     },
     {
       "source": "Workday:kyndryl/KyndrylProfessionalCareers",
@@ -296,17 +304,20 @@
     },
     {
       "source": "Workday:cnx/external_global",
-      "status": "error",
-      "postings_read": 0,
-      "error": "Public endpoint returned HTTP 429",
-      "error_code": "http_error",
-      "http_status": 429
+      "status": "ok",
+      "postings_read": 3,
+      "details_read": 0,
+      "invalid_postings": 0,
+      "capped": false,
+      "detail_cap_reached": false,
+      "india_filter_applied": true,
+      "detail_errors": []
     },
     {
       "source": "Workday:genpact/External_Careers",
       "status": "ok",
-      "postings_read": 173,
-      "details_read": 1,
+      "postings_read": 171,
+      "details_read": 0,
       "invalid_postings": 0,
       "capped": false,
       "detail_cap_reached": false,
@@ -321,26 +332,26 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "19:00 IST",
-    "runner_started_utc": "2026-12-27T18:32:38Z",
-    "collection_started_utc": "2026-12-27T18:32:41.963068+00:00",
-    "report_generated_utc": "2026-12-27T18:33:05.242856+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/52153011355"
+    "scheduled_target": "09:00 IST",
+    "runner_started_utc": "2026-12-28T12:07:00Z",
+    "collection_started_utc": "2026-12-28T12:07:10.357975+00:00",
+    "report_generated_utc": "2026-12-28T12:08:05.742300+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/52291439863"
   },
   "current_run": {
-    "unique_collected": 3526,
-    "checked": 3526,
+    "unique_collected": 3527,
+    "checked": 3527,
     "already_emailed": 0,
     "current_states": {
-      "Excluded": 3518,
+      "Excluded": 3519,
       "Review": 8
     },
     "filter_reasons": {
-      "skills": 3517,
-      "location": 3005,
-      "experience": 3380,
-      "date": 3311,
-      "role": 3222
+      "skills": 3518,
+      "location": 3007,
+      "experience": 3381,
+      "date": 3331,
+      "role": 3224
     }
   }
 }
