@@ -1,25 +1,25 @@
 {
-  "run_utc": "2026-12-31T11:25:23.148874+00:00",
-  "alert_links": 3518,
+  "run_utc": "2026-12-31T16:40:33.154896+00:00",
+  "alert_links": 3516,
   "pages_checked": 0,
-  "postings_evaluated": 3518,
+  "postings_evaluated": 3516,
   "new_matches_for_email": 0,
   "new_review_candidates_for_email": 0,
   "company_feeds_configured": 35,
   "tracker_totals": {
-    "Excluded": 7331,
+    "Excluded": 7332,
     "Review": 176
   },
   "preview": false,
   "email_alert_links": 0,
-  "company_board_jobs": 3518,
+  "company_board_jobs": 3516,
   "links_by_source": {
     "Greenhouse:airbnb": 197,
     "Greenhouse:cloudflare": 300,
-    "Greenhouse:commvault": 52,
+    "Greenhouse:commvault": 51,
     "Greenhouse:datadog": 300,
     "Greenhouse:dropbox": 87,
-    "Greenhouse:elastic": 295,
+    "Greenhouse:elastic": 294,
     "Greenhouse:epicgames": 105,
     "Greenhouse:figma": 152,
     "Greenhouse:gitlab": 243,
@@ -69,14 +69,14 @@
     {
       "source": "Greenhouse:commvault",
       "status": "ok",
-      "postings_read": 52,
+      "postings_read": 51,
       "invalid_postings": 0,
       "capped": false
     },
     {
       "source": "Greenhouse:elastic",
       "status": "ok",
-      "postings_read": 295,
+      "postings_read": 294,
       "invalid_postings": 0,
       "capped": false
     },
@@ -229,7 +229,7 @@
     {
       "source": "Workday:redhat/jobs",
       "status": "ok",
-      "postings_read": 19,
+      "postings_read": 20,
       "details_read": 0,
       "invalid_postings": 0,
       "capped": false,
@@ -240,7 +240,7 @@
     {
       "source": "Workday:paloaltonetworks/panwexternalcareers",
       "status": "ok",
-      "postings_read": 145,
+      "postings_read": 144,
       "details_read": 0,
       "invalid_postings": 0,
       "capped": false,
@@ -340,7 +340,7 @@
     {
       "source": "Workday:genpact/External_Careers",
       "status": "ok",
-      "postings_read": 120,
+      "postings_read": 119,
       "details_read": 0,
       "invalid_postings": 0,
       "capped": false,
@@ -356,25 +356,25 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "09:00 IST",
-    "runner_started_utc": "2026-12-31T11:25:17Z",
-    "collection_started_utc": "2026-12-31T11:25:23.148874+00:00",
-    "report_generated_utc": "2026-12-31T11:26:03.179337+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/52956001264"
+    "scheduled_target": "14:00 IST",
+    "runner_started_utc": "2026-12-31T16:40:25Z",
+    "collection_started_utc": "2026-12-31T16:40:33.154896+00:00",
+    "report_generated_utc": "2026-12-31T16:41:08.478584+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/53001399251"
   },
   "current_run": {
-    "unique_collected": 3518,
-    "checked": 3518,
+    "unique_collected": 3516,
+    "checked": 3516,
     "already_emailed": 0,
     "current_states": {
-      "Excluded": 3518
+      "Excluded": 3516
     },
     "filter_reasons": {
-      "skills": 3509,
-      "location": 3010,
-      "experience": 3375,
-      "date": 3468,
-      "role": 3218
+      "skills": 3507,
+      "location": 3008,
+      "experience": 3373,
+      "date": 3469,
+      "role": 3217
     }
   }
 }
