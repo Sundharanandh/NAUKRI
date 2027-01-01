@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-31T20:38:47.072849+00:00",
+  "run_utc": "2027-01-01T11:38:39.685758+00:00",
   "alert_links": 3515,
   "pages_checked": 0,
   "postings_evaluated": 3515,
@@ -8,7 +8,7 @@
   "company_feeds_configured": 35,
   "tracker_totals": {
     "Excluded": 7332,
-    "Review": 176
+    "Review": 177
   },
   "preview": false,
   "email_alert_links": 0,
@@ -18,8 +18,8 @@
     "Greenhouse:cloudflare": 300,
     "Greenhouse:commvault": 51,
     "Greenhouse:datadog": 300,
-    "Greenhouse:dropbox": 87,
-    "Greenhouse:elastic": 294,
+    "Greenhouse:dropbox": 88,
+    "Greenhouse:elastic": 293,
     "Greenhouse:epicgames": 105,
     "Greenhouse:figma": 152,
     "Greenhouse:gitlab": 242,
@@ -55,7 +55,7 @@
     {
       "source": "Greenhouse:dropbox",
       "status": "ok",
-      "postings_read": 87,
+      "postings_read": 88,
       "invalid_postings": 0,
       "capped": false
     },
@@ -76,7 +76,7 @@
     {
       "source": "Greenhouse:elastic",
       "status": "ok",
-      "postings_read": 294,
+      "postings_read": 293,
       "invalid_postings": 0,
       "capped": false
     },
@@ -229,7 +229,7 @@
     {
       "source": "Workday:redhat/jobs",
       "status": "ok",
-      "postings_read": 20,
+      "postings_read": 21,
       "details_read": 0,
       "invalid_postings": 0,
       "capped": false,
@@ -262,7 +262,7 @@
     {
       "source": "Workday:expedia/search",
       "status": "ok",
-      "postings_read": 12,
+      "postings_read": 11,
       "details_read": 0,
       "invalid_postings": 0,
       "capped": false,
@@ -356,25 +356,26 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "19:00 IST",
-    "runner_started_utc": "2026-12-31T20:38:39Z",
-    "collection_started_utc": "2026-12-31T20:38:47.072849+00:00",
-    "report_generated_utc": "2026-12-31T20:39:27.966897+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/53034744402"
+    "scheduled_target": "09:00 IST",
+    "runner_started_utc": "2027-01-01T11:38:35Z",
+    "collection_started_utc": "2027-01-01T11:38:39.685758+00:00",
+    "report_generated_utc": "2027-01-01T11:39:19.394819+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/53133132593"
   },
   "current_run": {
     "unique_collected": 3515,
     "checked": 3515,
     "already_emailed": 0,
     "current_states": {
-      "Excluded": 3515
+      "Excluded": 3514,
+      "Review": 1
     },
     "filter_reasons": {
       "skills": 3506,
       "location": 3007,
       "experience": 3372,
-      "date": 3471,
-      "role": 3216
+      "date": 3470,
+      "role": 3218
     }
   }
 }
