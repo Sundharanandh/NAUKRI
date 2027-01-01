@@ -1,8 +1,8 @@
 {
-  "run_utc": "2027-01-01T16:53:22.429746+00:00",
-  "alert_links": 3515,
+  "run_utc": "2027-01-01T20:58:14.102011+00:00",
+  "alert_links": 3516,
   "pages_checked": 0,
-  "postings_evaluated": 3515,
+  "postings_evaluated": 3516,
   "new_matches_for_email": 0,
   "new_review_candidates_for_email": 0,
   "company_feeds_configured": 35,
@@ -12,7 +12,7 @@
   },
   "preview": false,
   "email_alert_links": 0,
-  "company_board_jobs": 3515,
+  "company_board_jobs": 3516,
   "links_by_source": {
     "Greenhouse:airbnb": 197,
     "Greenhouse:cloudflare": 300,
@@ -36,7 +36,7 @@
     "Smartrecruiters:Nagarro1": 179,
     "Smartrecruiters:SGS": 10,
     "Smartrecruiters:SopraSteria1": 84,
-    "Workday:bah/BAH_Jobs": 1
+    "Workday:bah/BAH_Jobs": 2
   },
   "source_status": [
     {
@@ -306,21 +306,14 @@
     },
     {
       "source": "Workday:bah/BAH_Jobs",
-      "status": "partial",
+      "status": "ok",
       "postings_read": 300,
       "details_read": 2,
-      "invalid_postings": 1,
+      "invalid_postings": 0,
       "capped": true,
       "detail_cap_reached": false,
       "india_filter_applied": false,
-      "detail_errors": [
-        {
-          "error": "Public endpoint returned HTTP 429",
-          "error_code": "http_error",
-          "http_status": 429
-        }
-      ],
-      "error": "Public endpoint returned HTTP 429"
+      "detail_errors": []
     },
     {
       "source": "Workday:cnx/external_global",
@@ -352,24 +345,24 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "14:00 IST",
-    "runner_started_utc": "2027-01-01T16:53:17Z",
-    "collection_started_utc": "2027-01-01T16:53:22.429746+00:00",
-    "report_generated_utc": "2027-01-01T16:54:06.712909+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/53169002153"
+    "scheduled_target": "19:00 IST",
+    "runner_started_utc": "2027-01-01T20:58:07Z",
+    "collection_started_utc": "2027-01-01T20:58:14.102011+00:00",
+    "report_generated_utc": "2027-01-01T20:58:59.895826+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/53198656100"
   },
   "current_run": {
-    "unique_collected": 3515,
-    "checked": 3515,
+    "unique_collected": 3516,
+    "checked": 3516,
     "already_emailed": 0,
     "current_states": {
-      "Excluded": 3514,
+      "Excluded": 3515,
       "Review": 1
     },
     "filter_reasons": {
-      "skills": 3506,
-      "location": 3008,
-      "experience": 3373,
+      "skills": 3507,
+      "location": 3009,
+      "experience": 3374,
       "date": 3469,
       "role": 3217
     }
