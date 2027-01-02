@@ -1,5 +1,5 @@
 {
-  "run_utc": "2027-01-02T10:42:10.837668+00:00",
+  "run_utc": "2027-01-02T15:42:09.798111+00:00",
   "alert_links": 3507,
   "pages_checked": 0,
   "postings_evaluated": 3507,
@@ -7,7 +7,7 @@
   "new_review_candidates_for_email": 0,
   "company_feeds_configured": 35,
   "tracker_totals": {
-    "Excluded": 7332,
+    "Excluded": 7333,
     "Review": 177
   },
   "preview": false,
@@ -356,11 +356,11 @@
   ],
   "run_context": {
     "trigger": "schedule",
-    "scheduled_target": "09:00 IST",
-    "runner_started_utc": "2027-01-02T10:42:05Z",
-    "collection_started_utc": "2027-01-02T10:42:10.837668+00:00",
-    "report_generated_utc": "2027-01-02T10:43:10.466874+00:00",
-    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/53286117308"
+    "scheduled_target": "14:00 IST",
+    "runner_started_utc": "2027-01-02T15:42:04Z",
+    "collection_started_utc": "2027-01-02T15:42:09.798111+00:00",
+    "report_generated_utc": "2027-01-02T15:42:55.034231+00:00",
+    "run_url": "https://github.com/Sundharanandh/NAUKRI/actions/runs/53319186012"
   },
   "current_run": {
     "unique_collected": 3507,
@@ -374,7 +374,7 @@
       "skills": 3498,
       "location": 3000,
       "experience": 3365,
-      "date": 3463,
+      "date": 3462,
       "role": 3210
     }
   }
